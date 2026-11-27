@@ -236,16 +236,7 @@ Aşağıdaki metrikler ve teknoloji listesi, depodaki kaynak dosyalar, bağıml�
 
 ---
 
-## Uygulama Vitrini
 
-> Ekran görüntüleri `assets/screenshots/` dizinine eklendiğinde aşağıdaki vitrin tablosu GitHub üzerinde otomatik olarak görüntülenecektir.
-
-| Üç Boyutlu Oda ve Asistan | Sesli Komut ve Onay Kutusu | Fiş Tarama ve Bütçe | Planlar ve Sağlık Takibi |
-| :---: | :---: | :---: | :---: |
-| ![3D Kedi Odası](assets/screenshots/home_3d.png) | ![Sohbet ve Onay Kutusu](assets/screenshots/chat_inbox.png) | ![Fiş Tarama ve Bütçe](assets/screenshots/receipt_budget.png) | ![Planlar ve Sağlık](assets/screenshots/plans_health.png) |
-| Çevrimdışı Three.js GLB sahnesi | Çift uçlu VAD ve onay akışı | Şifreli fiş tarama ve bütçe takibi | CRON tekrarlar ile su ve kalori takibi |
-
----
 
 ## Altyapı ve Çalıştırma Referansı
 
